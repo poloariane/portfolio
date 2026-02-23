@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Types of Platform Technologies</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #cce5ff, #e6f0ff);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .hero {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: #2f5090;
+      color: white;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+      height: 145px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.4);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 1.9rem;
+      margin-bottom: 5px;
+    }
+
+    .hero p {
+      font-size: 0.95rem;
+      margin-bottom: 0;
+    }
+
+    .home-btn-wrapper {
+      text-align: left;   
+      margin: 40px 0;
+      padding-left: 40px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #d0eaf1;
+      color: rgb(3, 36, 73);
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background: #8ae4d3;
+    }
+
+.home-btn {
+  background:#2f5090 ;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 16px;
+}
+
+.home-btn:hover {
+  background: #10365e;
+}
+
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 200px auto 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .type-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .type-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .type-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .type-card .content {
+      padding: 20px;
+    }
+
+    .type-card .content h3 {
+      color: #073b72;
+      margin-bottom: 12px;
+    }
+
+    .type-card .content a {
+      color: #05627e;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    
+    <div class="hero-content">
+      <h1>Types of Platform Technologies</h1>
+      <p>Explore different categories and architectures powering modern platforms</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="type-card">
+      <a href="operating system platform.html">
+      <img src="images/os.jpg" alt="Operating Systems">
+      <div class="content">
+        <a href="operating system platform.html">Operating Systems</a>
+       
+
+      </div>
+    </div>
+
+    <div class="type-card">
+      <img src="images/computing.jpg" alt="Computing Platforms">
+      <div class="content">
+        <h3>Computing Platforms</h3>
+        <a href="computing platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+    <div class="type-card">
+      <img src="images/database.jpg" alt="Database Platforms">
+      <div class="content">
+        <h3>Database Platforms</h3>
+        <a href="database platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+    <div class="type-card">
+      <img src="images/storage.jpg" alt="Storage Platforms">
+      <div class="content">
+        <h3>Storage Platforms</h3>
+        <a href="storage platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+    <div class="type-card">
+      <img src="images/application.jpg" alt="Application Platform">
+      <div class="content">
+        <h3>Application Platforms</h3>
+        <a href="application platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+    <div class="type-card">
+      <img src="images/mobile.jpg" alt="Mobile Platforms">
+      <div class="content">
+        <h3>Mobile Platforms</h3>
+        <a href="mobile platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+    <div class="type-card">
+      <img src="images/web.jpg" alt="Web Platforms">
+      <div class="content">
+        <h3>Web Platforms</h3>
+        <a href="web platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+    <div class="type-card">
+      <img src="images/content.jpg" alt="Content Management System Platform">
+      <div class="content">
+        <h3>Content Management System Platform</h3>
+        <a href="content management system platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+    <div class="type-card">
+      <img src="images/media.jpg" alt="Media Platform">
+      <div class="content">
+        <h3>Media Platform</h3>
+        <a href="media platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+
+    <div class="type-card">
+      <img src="images/api.jpg" alt="API Platforms">
+      <div class="content">
+        <h3>API Platforms</h3>
+        <a href="api platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+    <div class="type-card">
+      <img src="images/analytics.jpg" alt="Analytics Platform">
+      <div class="content">
+        <h3>Analytics Platforms</h3>
+        <a href="analytics platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+  
+    <div class="type-card">
+      <img src="images/security.jpg" alt="Security Management System Platform">
+      <div class="content">
+        <h3>Security Management System Platforms</h3>
+        <a href="security management system platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+    <div class="type-card">
+      <img src="images/robotic.jpg" alt="Robotic Platform">
+      <div class="content">
+        <h3>Robotic Platforms</h3>
+        <a href="robotic platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+    <div class="type-card">
+      <img src="images/internet.jpg" alt="Internet of Things Platform">
+      <div class="content">
+        <h3>Internet of Things Platforms</h3>
+        <a href="internet of things platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+    <div class="type-card">
+      <img src="images/ai.jpg" alt="AI Platform">
+      <div class="content">
+        <h3>AI Platforms</h3>
+        <a href="ai platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+    <div class="type-card">
+      <img src="images/gaming.jpg" alt="Gaming Platform">
+      <div class="content">
+        <h3>Gaming Platforms</h3>
+        <a href="gaming platform.html" class="btn">Read more</a>
+      </div>
+    </div>
+
+  </main>
+
+  <div class="home-btn-wrapper">
+  <button class="home-btn" onclick="window.location.href='index.html'">Back to Home</button>
+</div>
+
+</body>
+</html>

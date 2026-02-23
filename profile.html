@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ariane C. Polo - Profile</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #cce5ff, #e6f0ff);
+      color: #333;
+    }
+
+    header {
+      background: #2f5090;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 30px;
+    }
+
+    .profile-card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .profile-card img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .profile-card h2 {
+      font-size: 22px;
+      margin-bottom: 5px;
+    }
+
+    .profile-card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .profile-card .quote {
+      margin-top: 12px;
+      font-style: italic;
+      color: #2f5090;
+      font-size: 15px;
+      text-align: center;
+    }
+
+    .view-btn {
+  display: inline-block;
+  margin-top: 15px;
+  background: #00C9A7;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.view-btn:hover {
+  background: #00997a;
+}
+
+
+    .info-section {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .info-section h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+      color: #2f5090;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 6px;
+    }
+
+    .info-section p, .info-section li {
+      font-size: 15px;
+      margin: 8px 0;
+      line-height: 1.5;
+    }
+
+    ul {
+      list-style: square inside;
+      padding-left: 10px;
+    }
+
+    .contact a {
+      color: #2f5090;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin: 30px 0 30px 30px;
+      background: #2f5090;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+    .back-btn:hover {
+      background: #1d3663;
+    }
+
+    @media(max-width: 800px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>My Profile</header>
+
+  <div class="container">
+
+    <div class="profile-card">
+      <img src="images/Ariane.jpg" alt="Ariane C. Polo">
+      <h2>Ariane C. Polo</h2>
+      <p>BSIT Student | Aspiring Developer</p>
+      <p class="quote">"Strive not to be a success, but rather to be of value."</p>
+      <a href="personal-info.html" class="view-btn">View More</a>
+    </div>
+
+
+    <div>
+      <div class="info-section">
+        <h3>About Me</h3>
+        <p>Hello! I'm <b>Ariane C. Polo</b>, a Bachelor of Science in Information Technology (BSIT) student. 
+        I love learning new programming languages and creating projects that improve my skills.</p>
+      </div>
+
+      <div class="info-section">
+        <h3>Skills</h3>
+        <ul>
+          <li>HTML & CSS (Beginner)</li>
+          <li>Basic Java</li>
+          <li>MS Office</li>
+          <li>Team Collaboration</li>
+        </ul>
+      </div>
+
+      <div class="info-section contact">
+        <h3>Contact</h3>
+        <p>Email: <a href="mailto:poloariane56@gmail.com">poloariane56@gmail.com</a></p>
+        <p>Phone: <a href="tel:09813708506">09813708506</a></p>
+      </div>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-btn">Back to Home</a>
+
+</body>
+</html>

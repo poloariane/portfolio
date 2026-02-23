@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratory Outputs</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #2f5090; color: #333; line-height: 1.6; }
+
+   header {
+  background: url("background.jpg") no-repeat center center/cover;
+  color: white;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+  display: flex;
+  font-size: 30px;
+  justify-content: center;   
+  align-items: flex-end;    
+  height: 150px;             
+  padding-bottom: 30px;      
+  font-weight: bold;
+  text-align: center;
+}
+
+
+    .container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s;
+      width: 250px;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      color: #2f5090;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #00C9A7;
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background: #028a70;
+    }
+
+    .back-btn {
+      display: inline-block;
+      background: #000;
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: bold;
+      margin-top: 20px;
+      transition: background 0.2s;
+      border-left: 5px solid #00C9A7;
+    }
+
+    .back-btn:hover {
+      background: #10365e;
+    }
+
+    .footer {
+      text-align: center;
+      margin: 30px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>LABORATORY OUTPUTS</header>
+
+  <div class="container">
+    <div class="card">
+      <h3>Personal Portfolio</h3>
+      <a href="laboratory1.html" class="btn">Laboratory 1</a>
+    </div>
+    <div class="card">
+      <h3>Log In Page</h3>
+      <a href="laboratory2.html" class="btn">Laboratory 2</a>
+    </div>
+    <div class="card">
+      <h3>Sign Up Page</h3>
+      <a href="laboratory3.html" class="btn">Laboratory 3</a>
+    </div>
+    <div class="card">
+      <h3>Home Page</h3>
+      <a href="laboratory4.html" class="btn">Laboratory 4</a>
+    </div>
+    <div class="card">
+      <h3>View Types</h3>
+      <a href="laboratory5.html" class="btn">Laboratory 5</a>
+    </div>
+    <div class="card">
+      <h3>Gallery Page</h3>
+      <a href="laboratory6.html" class="btn">Laboratory 6</a>
+    </div>
+    <div class="card">
+      <h3>Profile Page</h3>
+      <a href="laboratory7.html" class="btn">Laboratory 7</a>
+    </div>
+  </div>
+
+  <div class="footer">
+    <a href="index.html" class="back-btn">Back Home</a>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #cce5ff, #e6f0ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .welcome-box {
+      background: white;
+      padding: 40px 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      width: 400px;
+      text-align: center;
+    }
+
+    .welcome-box h1 {
+      margin-bottom: 15px;
+      color: #2f5090;
+    }
+
+    .welcome-box p {
+      margin-bottom: 25px;
+      font-size: 16px;
+    }
+
+    .welcome-box a {
+      display: inline-block;
+      margin: 10px 5px;
+      padding: 12px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .welcome-box a.portfolio-btn {
+      background: #2f5090;
+      color: white;
+    }
+
+    .welcome-box a.portfolio-btn:hover {
+      background: #1d3663;
+    }
+
+    .welcome-box a.logout-btn {
+      background: #d9534f;
+      color: white;
+    }
+
+    .welcome-box a.logout-btn:hover {
+      background: #b52b27;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="welcome-box">
+    <h1>Welcome to your account!</h1>
+    <p>You are now logged in.</p>
+    <a href="index.html" class="portfolio-btn">Go to Portfolio</a>
+    <a href="login.html" class="logout-btn" onclick="alert('You have been logged out!')">Logout</a>
+  </div>
+
+</body>
+</html>

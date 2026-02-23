@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Information - Ariane C. Polo</title>
+  <style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #cce5ff, #e6f0ff);
+    color: #333;
+  }
+
+  header {
+    background: #2f5090;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+
+  .container {
+    max-width: 1100px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px;
+  }
+
+  .info-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 30px 20px;
+    text-align: center;
+    transition: transform 0.2s;
+  }
+
+  .info-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .info-card h3 {
+    font-size: 18px;
+    color: #2f5090;
+    margin: 12px 0;
+  }
+
+  .info-card p {
+    font-size: 15px;
+    color: #555;
+  }
+
+  .back-btn, .nav-btn {
+    display: inline-block;
+    margin: 20px;
+    background: #2f5090;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+
+  .back-btn:hover, .nav-btn:hover {
+    background: #1d3663;
+    transform: translateY(-2px);
+  }
+
+
+  .btn-container {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+</style>
+
+</head>
+<body>
+
+  <header>Personal Information</header>
+
+  <div class="container">
+    <div class="info-card">
+      <h3>Birthdate</h3>
+      <p>March 27, 2006</p>
+    </div>
+
+    <div class="info-card">
+      <h3>Birth Place</h3>
+      <p>San Antonio N. Samar</p>
+    </div>
+
+    <div class="info-card">
+      <h3>Hobbies</h3>
+      <p>Readin Books</p>
+      <p>Eating</p>
+      <p>Playing Mobile Games</p>
+      <p>Watching Movie</p>
+    </div>
+
+    <div class="info-card">
+      <h3>Favorite Quote</h3>
+      <p>"Keep pushing forward no matter what."</p>
+    </div>
+  </div>
+
+  <a href="profile.html" class="back-btn">Back to Profile</a>
+  <a href="awards.html" class="nav-btn">Go to Gallery</a>
+
+</body>
+</html>

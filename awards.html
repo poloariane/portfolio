@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Awards - Ariane C. Polo</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #cce5ff, #e6f0ff);
+      color: #333;
+    }
+
+    header {
+      background: #2f5090;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .sub-header {
+      text-align: center;
+      margin: 20px 0;
+      font-size: 18px;
+      color: #2f5090;
+    }
+
+    .gallery-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .award-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+
+    .award-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .award-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .award-card p {
+      text-align: center;
+      padding: 12px;
+      font-weight: bold;
+      color: #2f5090;
+      font-size: 15px;
+    }
+
+
+    .btn-container {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .nav-btn {
+      display: inline-block;
+      margin: 10px;
+      background: #2f5090;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+    .nav-btn:hover {
+      background: #1d3663;
+    }
+  </style>
+</head>
+<body>
+
+  <header>My Awards</header>
+  <p class="sub-header">Achievements and Recognition</p>
+
+  <div class="gallery-container">
+    <div class="award-card">
+      <img src="images/with honors.jpg" alt="Academic Excellence Awardee">
+      <p>Academic Excellence Awardee 2024</p>
+    </div>
+
+    <div class="award-card">
+      <img src="images/research.jpg" alt="Best Research Presenter">
+      <p>Best Research Presenter 2024</p>
+    </div>
+
+    <div class="award-card">
+      <img src="images/completion.jpg" alt="Certificate of Completion">
+      <p>Certificate of Completion 2024</p>
+    </div>
+
+    <div class="award-card">
+      <img src="images/diploma.jpg" alt="Diploma">
+      <p>Diploma 2024</p>
+    </div>
+  </div>
+
+
+  <div class="btn-container">
+    <a href="personal-info.html" class="nav-btn">Back to Personal Info</a>
+    <a href="profile.html" class="nav-btn">Back to Profile</a>
+  </div>
+
+</body>
+</html>
